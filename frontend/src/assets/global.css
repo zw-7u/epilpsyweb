@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;900&family=Source+Sans+3:wght@400;600;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+  --bg-page:        #f5f7fa;          
+  --bg-card:        #ffffff;          
+  --bg-card-hover:  #f0f6ff;          
+  --bg-section-alt: #eef2f7;          
+
+
+  --txt:            #1a2332;          
+  --txt-secondary:  #4a5568;          
+  --txt-dim:        #718096;         
+  --txt-on-primary: #ffffff;          
+
+  --c-primary:      #2563eb;          
+  --c-primary-light:#dbeafe;          
+  --c-primary-dark: #1d4ed8;          
+  --c-accent:       #7c3aed;          
+  --c-accent-light: #ede9fe;          
+
+  --c-success:      #16a34a;
+  --c-success-bg:   #dcfce7;
+  --c-purple:       #7c3aed;
+  --c-purple-bg:    #ede9fe;
+  --c-warning:      #d97706;
+  --c-warning-bg:   #fef3c7;
+  --c-danger:       #dc2626;          
+  --c-danger-bg:    #fee2e2;
+  --c-info:         #0891b2;          
+  --c-info-bg:      #cffafe;
+
+  --border:         #e2e8f0;
+  --border-hover:   #cbd5e1;
+  --shadow-sm:      0 1px 3px rgba(0,0,0,.06), 0 1px 2px rgba(0,0,0,.04);
+  --shadow-md:      0 4px 12px rgba(0,0,0,.07), 0 2px 4px rgba(0,0,0,.04);
+  --shadow-lg:      0 10px 28px rgba(0,0,0,.10), 0 4px 8px rgba(0,0,0,.04);
+  --shadow-primary: 0 4px 14px rgba(37,99,235,.22);
+
+  --f-display:      'Source Sans 3', 'Noto Sans SC', sans-serif;
+  --f-body:         'Noto Sans SC', 'Source Sans 3', sans-serif;
+  --f-mono:         'JetBrains Mono', monospace;
+
+  --radius-sm:      6px;
+  --radius-md:      10px;
+  --radius-lg:      14px;
+  --radius-xl:      20px;
+
+  --grad-primary:   linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  --grad-success:   linear-gradient(135deg, #16a34a 0%, #059669 100%);
+  --grad-purple:    linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%);
+  --grad-danger:    linear-gradient(135deg, #dc2626 0%, #ef4444 100%);
+
+  --transition:     all .25s cubic-bezier(.4,0,.2,1);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: var(--f-body);
+  background: var(--bg-page);
+  color: var(--txt);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(18px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes scanMove {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(400%); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%      { opacity: .6; }
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-section-alt);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
